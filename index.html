@@ -7,7 +7,7 @@
 <meta name="description" content="Laura Moreira, dançarina, coreógrafa, professora de dança e atriz em São Paulo. Heels, Jazz Funk, Video Dance e Urbanas.">
 <meta property="og:title" content="Laura Moreira · Dançarina, coreógrafa, professora e atriz">
 <meta property="og:description" content="Jazz Funk, Heels, Video Dance e Urbanas · São Paulo">
-<meta property="og:image" content="img/laura-capa.jpg">
+<meta property="og:image" content="img/ensaio-rosto.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -80,8 +80,8 @@
   .more{display:inline-block;margin-top:24px;color:var(--accent);font-weight:600;text-decoration:none}
 
   /* galeria */
-  .gallery{columns:3 260px;column-gap:14px}
-  .gallery img{width:100%;height:auto;margin-bottom:14px;border-radius:6px;break-inside:avoid}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+  .gallery img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:6px}
 
   /* listas */
   .cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}
@@ -119,7 +119,7 @@
 
 <main id="topo">
   <div class="wrap hero">
-    <div class="hero-img"><img src="img/laura-capa.jpg" alt="Laura Moreira dançando no GAIA Connection" fetchpriority="high"></div>
+    <div class="hero-img"><img src="img/ensaio-rosto.jpg" alt="Retrato de Laura Moreira em estúdio, olhando por cima do ombro" fetchpriority="high"></div>
     <div>
       <p class="kicker">São Paulo · SP</p>
       <h1>Laura Moreira</h1>
@@ -214,8 +214,11 @@
     <div class="wrap">
       <p class="kicker">Fotos</p>
       <h2>Galeria</h2>
-      <p class="lead">GAIA Connection e Sunlight Festival.</p>
+      <p class="lead">Ensaio em estúdio, GAIA Connection e Sunlight Festival.</p>
       <div class="gallery">
+        <img src="img/ensaio-corpo-inteiro.jpg" width="854" height="1289" alt="Laura Moreira em estúdio, de salto, em pose de Heels" loading="lazy">
+        <img src="img/ensaio-heels.jpg" width="854" height="1289" alt="Laura Moreira em estúdio, inclinada, de salto" loading="lazy">
+        <img src="img/ensaio-rosto.jpg" width="854" height="1289" alt="Retrato de Laura Moreira em estúdio" loading="lazy">
         <img src="img/laura-principal.jpg" width="854" height="1280" alt="Laura Moreira no GAIA Connection" loading="lazy">
         <img src="img/galeria-01.jpg" width="854" height="1280" alt="Laura Moreira dançando no GAIA Connection" loading="lazy">
         <img src="img/galeria-02.jpg" width="854" height="1280" alt="Laura Moreira no GAIA Connection" loading="lazy">
